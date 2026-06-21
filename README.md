@@ -36,6 +36,7 @@ Headless CMS separates content management from the presentation layer, making it
 
 ## Open Source CMS
 
+- [UnfoldCMS](https://unfoldcms.com/) – Self-hosted Laravel CMS with a React + shadcn/ui admin, REST API v1 (42 endpoints), HMAC webhooks, and headless mode for Next.js, Astro, SvelteKit, and Nuxt. [GitHub](https://github.com/hpakdaman/unfoldcms) · [Demo](https://demo.unfoldcms.com)
 - [Strapi](https://strapi.io/) – Leading open-source Node.js headless CMS.
 - [Directus](https://directus.io/) – Open-source CMS for managing SQL-based data.
 - [Payload CMS](https://payloadcms.com/) – TypeScript-first, self-hosted headless CMS.
