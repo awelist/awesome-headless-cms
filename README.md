@@ -18,6 +18,7 @@ Headless CMS separates content management from the presentation layer, making it
 - [Static Site CMS](#static-site-cms)
 - [CMS for E-Commerce](#cms-for-e-commerce)
 - [CMS Framework Starters](#cms-framework-starters)
+- [Developer Tools](#developer-tools)
 - [API Clients & SDKs](#api-clients--sdks)
 - [Learning Resources](#learning-resources)
 - [Community & News](#community--news)
@@ -63,6 +64,10 @@ Headless CMS separates content management from the presentation layer, making it
 - [Next.js + Sanity Starter](https://github.com/sanity-io/sanity-template-nextjs-blog)
 - [Gatsby + DatoCMS Starter](https://github.com/datocms/gatsby-portfolio)
 - [Nuxt + Contentful Starter](https://github.com/nuxt/content)
+
+## Developer Tools
+
+- [Payload Components](https://www.payload-components.xyz/) - MIT registry and CLI for installing wired Payload CMS blocks into Payload v3 and Next.js projects.
 
 ## API Clients & SDKs
 
