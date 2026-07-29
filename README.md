@@ -79,6 +79,8 @@ Headless CMS separates content management from the presentation layer, making it
 - [Awesome CMS Tools](https://github.com/postlight/headless-wp-starter)
 - [Jamstack.org Headless CMS list](https://jamstack.org/headless-cms/)
 
+- [Payload Components](https://www.payload-components.xyz) - MIT registry of 67 typed Payload CMS blocks for Payload v3 and Next.js 15/16; installs owned source and automates Pages, renderer, types, and admin import-map wiring.
+
 ## Community & News
 
 - [r/headlessCMS](https://www.reddit.com/r/headlessCMS/) – Reddit community.
