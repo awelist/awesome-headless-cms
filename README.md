@@ -1,4 +1,4 @@
-# Awesome Headless CMS [![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/awesomelistsio/awesome)
+# Awesome Headless CMS [![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/brandonhimpfen/awesome-lists)
 
 [![GitHub Sponsors](https://srv-cdn.himpfen.io/badges/github/github-flat.svg)](https://github.com/sponsors/awesomelistsio) &nbsp; 
 [![Ko-Fi](https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg)](https://ko-fi.com/awesomelists) &nbsp; 
@@ -87,10 +87,10 @@ Headless CMS separates content management from the presentation layer, making it
 
 ## Related Awesome Lists
 
-- [Awesome JAMstack](https://github.com/awesomelistsio/awesome-jamstack)
-- [Awesome CMS](https://github.com/awesomelistsio/awesome-cms)
-- [Awesome Static Website Services](https://github.com/awesomelistsio/awesome-static-website-services)
-- [Awesome WordPress Headless](https://github.com/awesomelistsio/headless-wp-starter)
+- [Awesome JAMstack](https://github.com/brandonhimpfen/awesome-jamstack)
+- [Awesome CMS](https://github.com/brandonhimpfen/awesome-cms)
+- [Awesome Static Website Services](https://github.com/brandonhimpfen/awesome-static-website-services)
+- [Awesome WordPress Headless](https://github.com/brandonhimpfen/headless-wp-starter)
   
 ## Contribute
 
