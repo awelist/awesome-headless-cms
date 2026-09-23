@@ -34,6 +34,7 @@ Headless CMS separates content management from the presentation layer, making it
 - [Agility CMS](https://agilitycms.com/) – Enterprise-focused with great Next.js support.
 - [Hygraph (GraphCMS)](https://hygraph.com/) – GraphQL-native headless CMS.
 - [Gitana (Cloud CMS)](https://gitana.io/) - Enterprise headless CMS and content platform with APIs, workflow, and Git-like versioning.
+- [Contismo](https://contismo.com/) – Headless CMS for global publishing teams, with localization and structured content APIs.
 
 ## Open Source CMS
 
