@@ -1,11 +1,11 @@
 # Awesome Headless CMS [![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/brandonhimpfen/awesome-lists)
 
-[![Support Open Work](https://img.shields.io/badge/Support-Open%20Work-0A0A0A?style=flat&logo=github)](https://github.com/brandonhimpfen/support) 
-[![GitHub Sponsor](https://srv-cdn.himpfen.io/badges/github/github-flat.svg)](https://github.com/sponsors/brandonhimpfen) 
-[![Buy Me a Coffee](https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg)](https://buymeacoffee.com/brandonhimpfen) 
-[![Ko-Fi](https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg)](https://ko-fi.com/brandonhimpfen) 
+[![Support Open Work](https://img.shields.io/badge/Support-Open%20Work-0A0A0A?style=flat&logo=github)](https://github.com/brandonhimpfen/support)
+[![GitHub Sponsor](https://srv-cdn.himpfen.io/badges/github/github-flat.svg)](https://github.com/sponsors/brandonhimpfen)
+[![Buy Me a Coffee](https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg)](https://buymeacoffee.com/brandonhimpfen)
+[![Ko-Fi](https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg)](https://ko-fi.com/brandonhimpfen)
 [![PayPal](https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg)](https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ) <br />
-[![X](https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg)](https://x.com/ListsAwesome) 
+[![X](https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg)](https://x.com/ListsAwesome)
 [![Facebook](https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg)](https://www.facebook.com/awesomelists)
 
 > A curated list of awesome Headless CMS platforms, tools, resources, and guides for decoupled content management.
@@ -34,7 +34,7 @@ Headless CMS separates content management from the presentation layer, making it
 - [Agility CMS](https://agilitycms.com/) – Enterprise-focused with great Next.js support.
 - [Hygraph (GraphCMS)](https://hygraph.com/) – GraphQL-native headless CMS.
 - [Gitana (Cloud CMS)](https://gitana.io/) - Enterprise headless CMS and content platform with APIs, workflow, and Git-like versioning.
-- [Contismo](https://contismo.com/) – Headless CMS for global publishing teams, with localization and structured content APIs.
+- [Contismo](https://contismo.com/) – Headless CMS for global publishing teams, with localization, AI, and GraphQL APIs.
 
 ## Open Source CMS
 
@@ -48,7 +48,7 @@ Headless CMS separates content management from the presentation layer, making it
 
 ## Static Site CMS
 
-- [Forestry.io](https://forestry.io/) *(now deprecated)* – Used with Git and static site generators.
+- [Forestry.io](https://forestry.io/) _(now deprecated)_ – Used with Git and static site generators.
 - [CloudCannon](https://cloudcannon.com/) – CMS for Jekyll, Hugo, and Eleventy.
 - [Stackbit](https://www.stackbit.com/) – Visual editor for static sites and JAMstack.
 
@@ -93,7 +93,7 @@ Headless CMS separates content management from the presentation layer, making it
 - [Awesome CMS](https://github.com/brandonhimpfen/awesome-cms)
 - [Awesome Static Website Services](https://github.com/brandonhimpfen/awesome-static-website-services)
 - [Awesome WordPress Headless](https://github.com/brandonhimpfen/headless-wp-starter)
-  
+
 ## Contribute
 
 Contributions are welcome. Please ensure your submission fully follows the requirements outlined in [`CONTRIBUTING.md`](CONTRIBUTING.md), including formatting, scope alignment, and category placement.
