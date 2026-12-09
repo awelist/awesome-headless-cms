@@ -57,6 +57,7 @@ Headless CMS separates content management from the presentation layer, making it
 - [Commerce Layer](https://commercelayer.io/) – Headless e-commerce and content APIs.
 - [Saleor](https://saleor.io/) – GraphQL-based headless e-commerce platform.
 - [Sanity + Shopify Starter](https://github.com/sanity-io/template-shopify)
+- [OpenLup](https://github.com/openlup/openlup) – The open-source AI commerce engine with subscriptions built in: checkout, renewals, dunning, payment recovery and customer self-service.
 
 ## CMS Framework Starters
 
