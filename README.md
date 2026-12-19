@@ -49,6 +49,7 @@ Headless CMS separates content management from the presentation layer, making it
 
 - [Forestry.io](https://forestry.io/) *(now deprecated)* – Used with Git and static site generators.
 - [CloudCannon](https://cloudcannon.com/) – CMS for Jekyll, Hugo, and Eleventy.
+- [Pages CMS](https://pagescms.org/) – Open-source editor for Markdown, front matter, and media in GitHub repositories.
 - [Stackbit](https://www.stackbit.com/) – Visual editor for static sites and JAMstack.
 
 ## CMS for E-Commerce
