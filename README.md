@@ -53,6 +53,7 @@ Headless CMS separates content management from the presentation layer, making it
 
 ## CMS for E-Commerce
 
+- [Basklee](https://basklee.com/en) – Visual storefront builder and headless commerce backend for stores and multi-vendor marketplaces.
 - [Shopify Hydrogen + Headless CMS](https://shopify.dev/custom-storefronts/hydrogen)
 - [Commerce Layer](https://commercelayer.io/) – Headless e-commerce and content APIs.
 - [Saleor](https://saleor.io/) – GraphQL-based headless e-commerce platform.
